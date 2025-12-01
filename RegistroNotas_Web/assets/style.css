@@ -1,0 +1,163 @@
+/* =========================
+   RESET Y BODY
+========================= */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+
+    /* ✅ CLAVE PARA FOOTER ABAJO */
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background: #34495e;
+    color: #fff;
+    padding: 15px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: #ecf0f1;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+/* =========================
+   MAIN (OCUPA EL ESPACIO)
+========================= */
+main {
+    flex: 1;               /* ✅ ESTO EMPUJA EL FOOTER */
+    padding: 20px;
+}
+
+/* =========================
+   HOME
+========================= */
+.home-options {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.options .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 4px;
+    background: #3498db;
+    color: #fff;
+    text-decoration: none;
+}
+
+.options .btn.secondary {
+    background: #2ecc71;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background: #3498db;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+.login-form,
+form {
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+/* =========================
+   TABLAS
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #ecf0f1;
+}
+
+/* =========================
+   MENÚS
+========================= */
+.menu-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.menu-list li {
+    margin: 5px 0;
+}
+
+.menu-list a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+/* =========================
+   MENSAJES
+========================= */
+.msg {
+    background: #dff0d8;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   FOOTER (SIEMPRE ABAJO ✅)
+========================= */
+footer {
+    background: #34495e;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}

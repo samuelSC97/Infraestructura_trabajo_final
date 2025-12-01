@@ -1,0 +1,40 @@
+version: '3.7'
+
+services:
+  profesor_A:
+    image: mysql:5.7
+    container_name: profesor_A
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: registroNotas
+    volumes:
+      - profesor_A_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+    networks:
+      - mysql-network
+    command: --server-id=1 --log-bin=mysql-bin --binlog-do-db=registroNotas --gtid-mode=ON --enforce-gtid-consistency=TRUE
+
+  profesor_B:
+    image: mysql:5.7
+    container_name: profesor_B
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: registroNotas
+    volumes:
+      - profesor_B_data:/var/lib/mysql
+    ports:
+      - "3307:3306"
+    networks:
+      - mysql-network
+    depends_on:
+      - profesor_A
+    command: --server-id=2 --log-bin=mysql-bin --binlog-do-db=registroNotas --gtid-mode=ON --enforce-gtid-consistency=TRUE
+
+networks:
+  mysql-network:
+    driver: bridge
+
+volumes:
+  profesor_A_data:
+  profesor_B_data:
